@@ -14,7 +14,8 @@
 
 ## Example delivery
 
-`POST /nudges
+```
+ POST /nudges
  Host: localhost:4567
  Activity-Type: issuesDevstreamActivity
  Content-Type: application/json
@@ -34,4 +35,4 @@
      },
      ...
    ]
-}`
+}```
